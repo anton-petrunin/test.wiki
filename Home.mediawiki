@@ -7,3 +7,22 @@
 * '''p.16, l.12.''' The formulas should be n= d*10^j (mod 5^{j+1}); d*10^j; (5-d)*10^j.
 * '''p.16, l.16.''' We add "we assume that n=25, but it will be used only that n is odd"
 * '''p.16, l.23.''' mistake in the indexes --- it should be x_{i}+x_{n-1-i}=x_{n-1}
+* '''First Odd Number.''' We made a Russian version, the answers are 18 018 089 and 18 018 881. The English answers are included in the footnote. Hope it is okey.
+==Combinatorics==
+*'''p.23, l.6.''' n --> 66.
+*'''p.24, l.(-6).''' is 1 --> "is larger than 1".
+*'''p.26, Handshakes, l.(11).''' A <--> B 
+*'''p.30, l.7.''' 2x >= --> =<.
+*'''p.31, l.(-3).''' = --> \approx
+==Probability==
+*'''p.33, l.(-3).''' we did not translate it --- instead we wrote "The following problem is closely..." (Unsure what honest might mean in this context).
+*'''p.37, l.8.''' 
+*'''p.37, l.(-3).''' n --> 6.
+*'''p.38.'' we use \mathbb{P} instead of Pr --- hope it is OK.
+*'''p.42, l.(-1).''' k(( --> (k(
+==Geometry==
+*'''p.48, Magic with Cubes l.2 and further''' "cross sections" --> "projections".
+*'''p.55, the cite from Khovanov''' the word "coffin" changed its meaning --- now it is just a very hard problem; in 70's it was indeed a problem to kill someone. Eiter we add a footnote about it or (better) remove the last sentence in the citation "These kinds of problems were informally referred to as coffins." --- it has no essential info.
+==Games==
+*'''p.73, l.(-4).''' $1.08 --> $1.29.
+*'''p.75, l.13--15 + l.(-7)''' 4x P --> V
