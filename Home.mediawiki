@@ -28,3 +28,22 @@
 *'''p.75, l.13--15 + l.(-7)''' 4x P --> V
 ==Algorithms==
 *'''p.81.''' You sent us right picture, but the published book has wrong one.
+*'''p.84, l.(-10).''' "state can" --> "state of this pair of buckets can"
+*'''p.90.''' left/right has unclear meaning here, we use fall/escape instead.
+==More games==
+* '''first sentance''' hard to read we remove thing in () and add a sentence "Such argument can be a right strategy for another player".
+*'''p.99.''' you use φ and θ for gold cut --- do you want to keep it this way?
+*'''p.100, l.(-13)''' q --> p.
+==Handicaps==
+to be finished
+==Toughies==
+*'''p.121, l.6''' first --> previous.
+*'''p.127, Two Monks''' You assume that there are only finitely many monotonic segments. If you do not assume that, then the set might be connected, but not path-connected. In this case no solution. One way would be to can add a footnote about it --- tell us what is better for you.
+*'''p.129, formula, l.2''' m --> n.
+*'''Area versus Diameter'''
+** This is the so calle Buberbach's theorem or isodiametric inequality. The best proof is based on Brunn–Minkowski; it works in all dimesions. Is it OK to add it as a footnote?
+**'''p.131, formula, l.(-12)''' radius --> diameter.
+**'''p.132, first two formulas''' pi --> pi/2
+**'''p.134, formula'''  "2^{k-1}-2" --> "(2^{k-1}-2)"
+*'''Ys in the Plane'''
+*Is it okey to add a ref: Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85.
