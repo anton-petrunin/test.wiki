@@ -26,3 +26,5 @@
 ==Games==
 *'''p.73, l.(-4).''' $1.08 --> $1.29.
 *'''p.75, l.13--15 + l.(-7)''' 4x P --> V
+==Algorithms==
+*'''p.81.''' You sent us right picture, but the published book has wrong one.
