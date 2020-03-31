@@ -45,5 +45,9 @@ to be finished
 **'''p.131, formula, l.(-12)''' radius --> diameter.
 **'''p.132, first two formulas''' pi --> pi/2
 **'''p.134, formula'''  "2^{k-1}-2" --> "(2^{k-1}-2)"
-*'''Ys in the Plane'''
-*Is it okey to add a ref: Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85.
+*'''p.137, Ys in the Plane.''' Is it okey to add a ref: Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85-88.
+
+==Toughies==
+*'''p.147, l. 3--6''' The sentence does not seem to have sense.
+*'''p.151, l. 2--3''' y <--> x and  v <--> y
+*'''p.152, Illuminating, l. 3--4''' "in in" --> "it in".
