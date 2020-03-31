@@ -1,0 +1,9 @@
+==Insigh==
+* '''p.6, l.(-8)--(-6).''' I think it should be a better formulation (but we do not see a better one).
+* '''p.10, l.(-8)--(-7).''' we changed "the measure of the distances" to "total length of the intervals I_{ij}".
+* '''p.10, l.(-3).''' j must be zero.
+==Numbers==
+* '''p.15, l.(-7).''' k --> n.
+* '''p.16, l.12.''' The formulas should be n= d*10^j (mod 5^{j+1}); d*10^j; (5-d)*10^j.
+* '''p.16, l.16.''' We add "we assume that n=25, but it will be used only that n is odd"
+* '''p.16, l.23.''' mistake in the indexes --- it should be x_{i}+x_{n-1-i}=x_{n-1}
