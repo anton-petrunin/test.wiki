@@ -1,3 +1,5 @@
+*You refer to color on the pictures, but printed version (likely) will be b/w --- should we make changes in the text?
+
 ==Insigh==
 * '''p.6, l.(-8)—(-6).''' It should be a better formulation (but we do not see a better one).
 * '''p.10, l.(-8)—(-7).''' we changed "the measure of the distances" to "total length of the intervals I_{ij}".
