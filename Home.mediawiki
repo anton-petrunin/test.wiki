@@ -43,7 +43,7 @@ to be finished
 ** This is the so calle Buberbach's theorem or isodiametric inequality. The best proof is based on Brunn–Minkowski; it works in all dimesions. Is it OK to add it as a footnote?
 **'''p.131, formula, l.(-12).''' radius → diameter.
 **'''p.132, first two formulas.''' 2x: π → π/2
-**'''p.134, formula.'''  "2^{k-1}-2" → "(2^{k-1}-2)"
+*'''p.134, formula.'''  "2^{k-1}-2" → "(2^{k-1}-2)". By the way is it possible to see this identity without calculations?
 *'''p.137, Ys in the Plane.''' Is it okey to add a ref: Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85-88.
 
 ==Toughies==
