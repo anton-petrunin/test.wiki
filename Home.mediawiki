@@ -13,7 +13,7 @@
 *'''p.24, l.(-6).''' is 1 → "is larger than 1".
 *'''p.26, Handshakes, l.(11).''' A ↔ B 
 *'''p.30, l.7.''' 2x ≥ → ≤.
-*'''p.31, l.(-3).''' = → \approx
+*'''p.31, l.(-3).''' = → ≈
 ==Probability==
 *'''p.33, l.(-3).''' we did not translate it — instead we wrote "The following problem is closely..." (Unsure what honest might mean in this context).
 *'''p.37, l.8.''' 
