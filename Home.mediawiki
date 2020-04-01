@@ -15,7 +15,7 @@
 *'''p.30, l.7.''' 2x ≥ → ≤.
 *'''p.31, l.(-3).''' = → ≈
 ==Probability==
-*'''p.33, l.(-3).''' we did not translate it — instead we wrote "The following problem is closely..." (Unsure what honest might mean in this context).
+*'''p.33, l.(-3).''' we did not translate it — instead we wrote "The following problem is closely..." (Unsure what "honest" might mean in this context).
 *'''p.37, l.(-3).''' n → 6.
 *'''p.38.''' we use ℙ instead of Pr — hope it is OK.
 *'''p.42, l.(-1).''' k(( → (k(
