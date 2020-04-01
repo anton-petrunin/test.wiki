@@ -10,7 +10,7 @@
 * '''First Odd Number.''' We made a Russian version, the answers are 18 018 089 and 18 018 881. The English answers are included in the footnote. Hope it is okey.
 ==Combinatorics==
 *'''p.23, l.6.''' n → 66.
-*'''p.24, l.(-6).''' is 1 → "is larger than 1".
+*'''p.24, l.(-6).''' "is 1" → "is larger than 1".
 *'''p.26, Handshakes, l.(11).''' A ↔ B 
 *'''p.30, l.7.''' 2x ≥ → ≤.
 *'''p.31, l.(-3).''' = → ≈
