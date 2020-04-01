@@ -31,7 +31,7 @@
 *'''p.90.''' left/right has unclear meaning here, we use fall/escape instead.
 ==More games==
 * '''first sentance.''' hard to read we remove thing in () and add a sentence "Such argument can be a right strategy for another player".
-*'''p.99.''' you use φ and θ for gold cut — do you want to keep it this way?
+*'''p.99.''' you use φ and θ (p. 86) for gold cut — do you want to keep it this way?
 *'''p.100, l.(-13).''' q → p.
 ==Handicaps==
 to be finished
