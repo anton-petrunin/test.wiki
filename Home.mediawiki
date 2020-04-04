@@ -53,7 +53,7 @@ to be finished
 *'''p.147, l. 3—6.''' The sentence does not seem to have sense.
 *'''p.151, l. 2—3.''' y ↔ x and  v ↔ y
 *'''p.152, Illuminating, l. 3—4''' "in in" → "it in".
-*'''p.153, l. 2''' it seems that Penrose did it before Klee; should we say it? [Lionel Penrose and Roger Penrose, Puzzles for christmas, New Scientist 25(1958), 1580--1581.]
+*'''p.153, l. 2''' it seems that Penrose did it before Klee; should we say it? )Lionel Penrose and Roger Penrose, Puzzles for christmas, New Scientist 25(1958), 1580--1581.)
 *'''p.154, l. (-8)—(-6).''' We can not get the meaning of this sentence — infection is connected to number of investigations, but why it is a warning, and why it is in one sentence?
 *'''p.155, l. (-2).''' 8760 → 876
 *'''p.156, l. 3—17.''' a part repeated from the formulatin, we changed notation as in the formulation n → k, a → m, b → n.
