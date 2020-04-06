@@ -56,6 +56,7 @@ version works for even n.
 **finished
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
+*'''p.54, l.(-6)''' uyxv → uyvx
 *'''p.55, the cite from Khovanova.''' the word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone. We removed the last sentence in the citation "These kinds of problems were informally referred to as coffins." — it has no essential info.
 **finished
 ==Games==
@@ -89,6 +90,7 @@ alive---which is what we've been assuming---then the duel should never have been
 ==Handicaps==
 to be finished
 ==Toughies==
+*'''p.120, l.(-2).''' 16 → 15.
 *'''p.121, l.6.''' first → previous.
 *'''p.127, Two Monks.''' You assume that there are only finitely many monotonic segments. If you do not assume that, then the set might be connected, but not path-connected. In this case no solution. One way would be to can add a footnote about it — tell us what is better for you.
 *'''p.129, formula, l. 2.''' m → n.
