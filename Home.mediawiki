@@ -40,6 +40,7 @@ version works for even n.
 **finished
 *'''p.31, l.(-3).''' = → ≈
 **finished
+
 ==Probability==
 *'''p.33, l.(-4).''' reference changed to Tim van de Brug, Wouter Kager, and Ronald Meester, The asymptotics of group Russian roulette, Markov Processes and Related Fields 23, 35 - 66 (2017)
 **finished
@@ -59,17 +60,20 @@ version works for even n.
 *'''p.54, l.(-6)''' uyxv → uyvx
 *'''p.55, the cite from Khovanova.''' the word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone. We removed the last sentence in the citation "These kinds of problems were informally referred to as coffins." — it has no essential info.
 **finished
+
 ==Games==
 *'''p.73, l.(-4).''' $1.08 → $1.29.
 **finished
 *'''p.75, l.13—15 + l.(-7).''' 4x P → V
 **finished
+
 ==Algorithms==
 *'''p.84, l.(-10).''' "state can" → "state of this pair of buckets can"
 **finished
 *'''p.89.''' θ → φ 
 **finished
 *'''p.92.''' left/right has unclear meaning here, we use fall/escape instead.
+
 ==More games==
 * '''first sentance.''' removed () and added a sentence "Such argument can be a right strategy for another player".
 **finished
@@ -91,20 +95,26 @@ alive---which is what we've been assuming---then the duel should never have been
 
 ==Handicaps==
 to be finished
+
 ==Toughies==
 *'''p.120, l.(-2).''' 16 → 15.
+**finished
 *'''p.121, l.6.''' first → previous.
+**finished
 *'''p.127, Two Monks.''' Added the following in a footnote after first sentence.
 
 It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, if do not assume that, then the answer to the puzzle will be different.
 
 *'''p.129, l.9+ formula, l. 2+3.''' m → n.
 **finished
-*'''Area versus Diameter'''
-** This is the so calle Buberbach's theorem or isodiametric inequality. The best proof is based on Brunn–Minkowski; it works in all dimesions. Is it OK to add it as a footnote?
-**'''p.131, formula, l.(-12).''' radius → diameter.
-**'''p.131, l.(-10).''' we add that "this is the so called Lebesgue's problem"
-**'''p.132, first two formulas.''' 2x: π → π/2
+
+*'''Area versus Diameter''' We add the following footnote after the first par:
+
+This is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy.
+
+*'''p.131, formula, l.(-12).''' radius → diameter.
+*'''p.131, l.(-10).''' we add that "this is the so called Lebesgue's problem"
+*'''p.132, first two formulas.''' 2x: π → π/2
 *'''p.134, formula.'''  "2^{k-1}-2" → "(2^{k-1}-2)". By the way is it possible to see this identity without calculations?
 *'''p.137, Ys in the Plane.''' Is it okey to add a ref: Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85-88.
 
