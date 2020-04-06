@@ -92,7 +92,10 @@ to be finished
 ==Toughies==
 *'''p.120, l.(-2).''' 16 → 15.
 *'''p.121, l.6.''' first → previous.
-*'''p.127, Two Monks.''' You assume that there are only finitely many monotonic segments. If you do not assume that, then the set might be connected, but not path-connected. In this case no solution. One way would be to can add a footnote about it — tell us what is better for you.
+*'''p.127, Two Monks.''' Added the following in a footnote after first sentence.
+
+It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, if do not assume that, then the answer to the puzzle will be different.
+
 *'''p.129, l.9+ formula, l. 2+3.''' m → n.
 **finished
 *'''Area versus Diameter'''
