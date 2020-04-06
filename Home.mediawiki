@@ -53,8 +53,11 @@ version works for even n.
 **finished
 ==Geometry==
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
+**finished
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
-*'''p.55, the cite from Khovanova.''' the word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone. Either we add a footnote about it or (better) remove the last sentence in the citation "These kinds of problems were informally referred to as coffins." — it has no essential info.
+**finished
+*'''p.55, the cite from Khovanova.''' the word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone. We removed the last sentence in the citation "These kinds of problems were informally referred to as coffins." — it has no essential info.
+**finished
 ==Games==
 *'''p.73, l.(-4).''' $1.08 → $1.29.
 *'''p.75, l.13—15 + l.(-7).''' 4x P → V
