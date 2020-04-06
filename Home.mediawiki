@@ -60,7 +60,9 @@ version works for even n.
 **finished
 ==Games==
 *'''p.73, l.(-4).''' $1.08 → $1.29.
+**finished
 *'''p.75, l.13—15 + l.(-7).''' 4x P → V
+**finished
 ==Algorithms==
 *'''p.81.''' You sent us right picture, but the published book has wrong one.
 *'''p.84, l.(-10).''' "state can" → "state of this pair of buckets can"
