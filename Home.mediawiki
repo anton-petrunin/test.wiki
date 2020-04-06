@@ -8,7 +8,9 @@
 **finished
 ==Numbers==
 * '''p.15, l.(-7).''' k → n.
-* '''p.16, l.12.''' The formulas should be n= d*10^j (mod 5^{j+1}); d*10^j; (5-d)*10^j.
+**finished
+* '''p.16, l.12.''' Changed to "Then n = c*5^j (mod 5^{j+1}), for some c in {1,2,3,4}.  Since 5 is prime, it follows that there's some d also in {1,2,3,4} such that d*10^j is also equal to c*5^j (mod 5^{j+1}).  Then either subtracting d*10^j or adding (5-d)*10^j will keep n zero-free and boost its divisibility, a contradiction."
+**finished
 * '''p.16, l.16.''' We add "we assume that n=25, but it will be used only that n is odd"
 * '''p.16, l.23.''' mistake in the indexes — it should be x_{i}+x_{n-1-i}=x_{n-1}
 * '''First Odd Number.''' We made a Russian version, the answers are 18 018 089 and 18 018 881. The English answers are included in the footnote. Hope it is okey.
