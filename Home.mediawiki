@@ -4,9 +4,7 @@
 * '''p.6, l.(-8)—(-6).''' It should be a better formulation (but we do not see a better one).
 * '''p.10, l.(-8)—(-7).''' we changed "the measure of the distances" to "total length of the intervals I_{ij}".
 **finished
-* '''p.10, l.(-3).''' Changed to "This we can achieve by taking
-the interval [0,1/k] and adding the points 2/k, 3/k, ..., (k-1)/k, 1 or taking the interval [(k-1)/k,1]
-and adding the points 0, 1/k, 2/k, ..., (k-2)/k."
+* '''p.10, l.(-3).''' Changed to "This we can achieve by taking the interval [0,1/k] and adding the points 2/k, 3/k, ..., (k-1)/k, 1 or taking the interval [(k-1)/k,1] and adding the points 0, 1/k, 2/k, ..., (k-2)/k."
 **finished
 ==Numbers==
 * '''p.15, l.(-7).''' k → n.
