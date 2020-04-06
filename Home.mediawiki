@@ -110,7 +110,7 @@ It's reasonable to assume there are only finitely many monotonic segments; it do
 
 *'''Area versus Diameter''' We add the following footnote after the first par:
 
-This is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy.
+This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy.
 
 *'''p.131, formula, l.(-12).''' radius → diameter.
 *'''p.131, l.(-10).''' we add that "this is the so called Lebesgue's problem"
