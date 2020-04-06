@@ -64,9 +64,9 @@ version works for even n.
 *'''p.75, l.13—15 + l.(-7).''' 4x P → V
 **finished
 ==Algorithms==
-*'''p.81.''' You sent us right picture, but the published book has wrong one.
 *'''p.84, l.(-10).''' "state can" → "state of this pair of buckets can"
-*'''p.90.''' left/right has unclear meaning here, we use fall/escape instead.
+**finished
+*'''p.92.''' left/right has unclear meaning here, we use fall/escape instead.
 ==More games==
 * '''first sentance.''' hard to read we remove thing in () and add a sentence "Such argument can be a right strategy for another player".
 *'''p.99.''' you use φ and θ (p. 86) for gold cut — do you want to keep it this way?
