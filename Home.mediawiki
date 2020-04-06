@@ -41,10 +41,16 @@ version works for even n.
 *'''p.31, l.(-3).''' = → ≈
 **finished
 ==Probability==
+*'''p.33, l.(-4).''' reference changed to Tim van de Brug, Wouter Kager, and Ronald Meester, The asymptotics of group Russian roulette, Markov Processes and Related Fields 23, 35 - 66 (2017)
+**finished
 *'''p.33, l.(-3).''' we did not translate it — instead we wrote "The following problem is closely..." (Unsure what "honest" might mean in this context).
-*'''p.37, l.(-3).''' n → 6.
+**finished
+*'''p.37, l.(-3)—(-2).'''2x n → 6.
+**finished
 *'''p.38.''' we use ℙ instead of Pr — hope it is OK.
-*'''p.42, l.(-1).''' k(( → (k(
+**finished
+*'''p.42, l.(-1).''' k(( → (k(..)
+**finished
 ==Geometry==
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
