@@ -77,6 +77,7 @@ version works for even n.
 **finished
 *'''p.100, end.''' Added the following;
 **finished
+
 But wait.  We'e been assuming the others wouldn't do that, but now that we have allowed Alice that
 option, we must surely allow it to the others.  They can work out that whenever three duelers are still
 alive, Alice will never aim to kill.  Again applying retrograde analysis, if it gets to Carol with
@@ -87,6 +88,7 @@ Going back one turn, we deduce that Bob should indeed shoot into the air and the
 
 Thinking back on it, it's pretty obvious that if the highest priority for all three parties is to stay
 alive---which is what we've been assuming---then the duel should never have been arranged.
+
 ==Handicaps==
 to be finished
 ==Toughies==
