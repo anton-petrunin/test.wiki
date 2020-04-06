@@ -9,13 +9,31 @@
 ==Numbers==
 * '''p.15, l.(-7).''' k → n.
 **finished
-* '''p.16, l.12.''' Changed to "Then n = c*5^j (mod 5^{j+1}), for some c in {1,2,3,4}.  Since 5 is prime, it follows that there's some d also in {1,2,3,4} such that d*10^j is also equal to c*5^j (mod 5^{j+1}).  Then either subtracting d*10^j or adding (5-d)*10^j will keep n zero-free and boost its divisibility, a contradiction."
+* '''p.16, l.12.''' Changed to the following.
 **finished
-* '''p.16, l.16.''' We add "we assume that n=25, but it will be used only that n is odd"
-* '''p.16, l.23.''' mistake in the indexes — it should be x_{i}+x_{n-1-i}=x_{n-1}
+
+Then n = c*5^j (mod 5^{j+1}), for some c in {1,2,3,4}.  Since 5 is prime, it follows that there's some d also in {1,2,3,4} such that d*10^j is also equal to c*5^j (mod 5^{j+1}).  Then either subtracting d*10^j or adding (5-d)*10^j will keep n zero-free and boost its divisibility, a contradiction.
+
+* '''p.16, Sums and Differences.''' Changed to the following.
+**finished
+Assume the set X, with members x_1 < x_2 < ... < x_25, is a counterexample.  Since the sums
+x_{25} + x_1, x_{25} + X_2, ..., x_{25} + x_{24} are not in X, the corresponding differences are in X;
+it follows that X_1 + x_{24} = x_2 + x_{24} = x_3 + x_{23} + ... = x_{12} + x_{13} = x_{25}.
+
+The sums x_{24} + x_2, x_{24} + x_3, ..., x_{24} + x_{23} also exceed x_{25} (since x_{25} = x_{24} + x_1), thus
+are not in X, so again the corresponding differences are in X.  The difference x_{24} - x{23} can only be x_1,
+so the numbers x_2 up to x_{22} must pair up with x_2 + x_{22} = x_3 + x_{21} = x_4 + x_{20} = ... = x_{11} + x_{13} = x_{24}.
+But that leaves out x_{12}, so no such X can exist, and the puzzle's statement is proved.
+
+The proof works for 25 replaced by any odd number n > 3 (for n=3, the set {1,2,3} is a counterexample) and a simpler
+version works for even n.
+
 * '''First Odd Number.''' We made a Russian version, the answers are 18 018 089 and 18 018 881. The English answers are included in the footnote. Hope it is okey.
+**finished
+
 ==Combinatorics==
 *'''p.23, l.6.''' n → 66.
+**finished
 *'''p.24, l.(-6).''' "is 1" → "is larger than 1".
 *'''p.26, Handshakes, l.(11).''' A ↔ B 
 *'''p.30, l.7.''' 2x ≥ → ≤.
