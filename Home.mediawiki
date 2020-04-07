@@ -1,11 +1,15 @@
-*You refer to color on the pictures, but printed version (likely) will be b/w --- should we make changes in the text?
+*We exchanged refs to color in pictures to b/w version. 
+**finished
 
 ==Insigh==
 * '''p.6, l.(-8)—(-6).''' It should be a better formulation (but we do not see a better one).
+
 * '''p.10, l.(-8)—(-7).''' we changed "the measure of the distances" to "total length of the intervals I_{ij}".
 **finished
+
 * '''p.10, l.(-3).''' Changed to "This we can achieve by taking the interval [0,1/k] and adding the points 2/k, 3/k, ..., (k-1)/k, 1 or taking the interval [(k-1)/k,1] and adding the points 0, 1/k, 2/k, ..., (k-2)/k."
 **finished
+
 ==Numbers==
 * '''p.15, l.(-7).''' k → n.
 **finished
@@ -107,8 +111,10 @@ to be finished
 ==Toughies==
 *'''p.120, l.(-2).''' 16 → 15.
 **finished
+
 *'''p.121, l.6.''' first → previous.
 **finished
+
 *'''p.127, Two Monks.''' Added the following in a footnote after first sentence.
 
 It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, if do not assume that, then the answer to the puzzle will be different.
@@ -135,10 +141,20 @@ This statement is known as ''isodiametric inequality''. Another proof can be obt
 
 ==Unsolved Puzzles==
 *'''p.147, l. 3—6.''' The sentence does not seem to have sense.
-*'''p.151, l. 2—3.''' y ↔ x and  v ↔ y
+
 *'''p.152, Illuminating, l. 3—4''' "in in" → "it in".
-*'''p.153, l. 2''' it seems that Penrose did it before Klee; should we say it? (Lionel Penrose and Roger Penrose, Puzzles for christmas, New Scientist 25(1958), 1580--1581.)
+**finished
+
+*'''p.153, l. 2''' Added a footnote: Practiacally the same example was given in Lionel Penrose and Roger Penrose, Puzzles for christmas, New Scientist 25(1958), 1580--1581.
+**finished
+
 *'''p.154, l. (-8)—(-6).''' We can not get the meaning of this sentence — infection is connected to number of investigations, but why it is a warning, and why it is in one sentence?
+
 *'''p.155, l. (-2).''' 8760 → 876
+**finished
+
 *'''p.156, l. 3—17.''' a part repeated from the formulatin, we changed notation as in the formulation n → k, a → m, b → n.
+**finished
+
 *'''p.157, l.(-6).''' Wojcik → W\'{o}jcik.
+**finished
