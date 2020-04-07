@@ -58,7 +58,7 @@ version works for even n.
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
 *'''p.54, l.(-6)''' uyxv → uyvx
-*'''p.55, the cite from Khovanova.''' the word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone. We removed the last sentence in the citation "These kinds of problems were informally referred to as coffins." — it has no essential info.
+*'''p.55, citation from Khovanova.''' We removed the last sentence "These kinds of problems were informally referred to as coffins". The word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone and the sentance has no essential info.
 **finished
 
 ==Games==
@@ -123,7 +123,7 @@ This statement is known as ''isodiametric inequality''. Another proof can be obt
 *'''p.134, formula.'''  "2^{k-1}-2" → "(2^{k-1}-2)". 
 **finished
 
-*'''p.137, Ys in the Plane.''' Is it okey to add a ref: Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85-88.
+*'''p.137, Ys in the Plane.''' Added a footnote after first par: This problem had been considered in Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85--88.
 
 ==Unsolved Puzzles==
 *'''p.147, l. 3—6.''' The sentence does not seem to have sense.
