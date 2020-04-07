@@ -52,7 +52,9 @@ version works for even n.
 **finished
 *'''p.42, l.(-1).''' k(( → (k(..)
 **finished
+
 ==Geometry==
+
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
 **finished
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
@@ -62,23 +64,29 @@ version works for even n.
 **finished
 
 ==Games==
+
 *'''p.73, l.(-4).''' $1.08 → $1.29.
 **finished
 *'''p.75, l.13—15 + l.(-7).''' 4x P → V
 **finished
 
 ==Algorithms==
+
 *'''p.84, l.(-10).''' "state can" → "state of this pair of buckets can"
 **finished
+
 *'''p.89.''' θ → φ 
 **finished
+
 *'''p.92.''' left/right has unclear meaning here, we use fall/escape instead.
 
 ==More games==
 * '''first sentance.''' removed () and added a sentence "Such argument can be a right strategy for another player".
 **finished
+
 *'''p.100, l.(-13).''' q → p.
 **finished
+
 *'''p.100, end.''' Added the following;
 **finished
 
@@ -108,7 +116,7 @@ It's reasonable to assume there are only finitely many monotonic segments; it do
 *'''p.129, l.9+ formula, l. 2+3.''' m → n.
 **finished
 
-*'''Area versus Diameter''' We add the following footnote after the first par:
+*'''Area versus Diameter''' We add the following to the first par:
 
 This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy.
 
