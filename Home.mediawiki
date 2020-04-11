@@ -140,7 +140,7 @@ This statement is known as ''isodiametric inequality''. Another proof can be obt
 *'''p.137, Ys in the Plane.''' Added a footnote after first par: This problem had been considered in Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85--88.
 
 ==Unsolved Puzzles==
-*'''p.147, l. 3—6.''' The sentence does not seem to have sense.
+*'''p.147, l. 3—6.''' Maybe it is better to change "reasonable" → "simple" --- any strategy can be described as a "potential function" and working strategy should be reasonable.
 
 *'''p.152, Illuminating, l. 3—4''' "in in" → "it in".
 **finished
