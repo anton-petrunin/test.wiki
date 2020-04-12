@@ -157,6 +157,8 @@ Péter Gács's proof works only for a much larger constant.(+ref)
 *'''p.153, l. 2''' Added a footnote: Practiacally the same example was given in Lionel Penrose and Roger Penrose, Puzzles for christmas, New Scientist 25(1958), 1580--1581.
 **finished
 
+*'''p.154, end of Gridlock''' added a ref to "The jammed phase of the Biham-Middleton-Levine traffic model" by O. Angel and Co.
+
 *'''p.154, l. (-8)—(-6).''' We can not get the meaning of this sentence — infection is connected to number of investigations, but why it is a warning, and why it is in one sentence?
 
 *'''p.155, l. (-2).''' 8760 → 876
