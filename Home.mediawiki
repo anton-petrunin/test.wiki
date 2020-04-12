@@ -142,6 +142,13 @@ This statement is known as ''isodiametric inequality''. Another proof can be obt
 ==Unsolved Puzzles==
 *'''p.147, l. 3—6.''' Maybe it is better to change "reasonable" → "simple" --- any strategy can be described as a "potential function" and working strategy should be reasonable.
 
+*'''p.147, end of Conway's Angle and Devil''' Added to the end.
+
+[Since the publication of English original, this problem was solved by independently at least 4 times.
+Oddvar Kloster's proof and András Máthé's proof work for the 2-angel.(+ref)(+ref)
+Brian Bowditch's proof works for the 4-angel.(+ref)
+Péter Gács's proof works only for a much larger constant.(+ref)]
+
 *'''p.152, Illuminating, l. 3—4''' "in in" → "it in".
 **finished
 
