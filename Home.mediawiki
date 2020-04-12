@@ -165,6 +165,10 @@ Péter Gács's proof works only for a much larger constant.(+ref)
 
 Since the publication of English original, this problem was solved by Torsten Mütze +ref.
 
+*'''p.155, Buliding Venn,''' added before "But the original..."
+
+A dual problem was solved by Gara Pruesse and Frank Ruskey.(+ref)
+
 *'''p.155, l. (-2).''' 8760 → 876
 **finished
 
