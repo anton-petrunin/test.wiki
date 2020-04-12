@@ -175,5 +175,9 @@ A dual problem was solved by Gara Pruesse and Frank Ruskey.(+ref)
 *'''p.156, l. 3—17.''' a part repeated from the formulatin, we changed notation as in the formulation n → k, a → m, b → n.
 **finished
 
+*'''p.157, All Roads.''' Added to the end. 
+
+Since the publication of English original, this problem was solved by Avraham Naumovich Trahtman +ref.
+
 *'''p.157, l.(-6).''' Wojcik → W\'{o}jcik.
 **finished
