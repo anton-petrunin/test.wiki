@@ -161,6 +161,10 @@ Péter Gács's proof works only for a much larger constant.(+ref)
 
 *'''p.154, l. (-8)—(-6).''' We can not get the meaning of this sentence — infection is connected to number of investigations, but why it is a warning, and why it is in one sentence?
 
+*'''p.155, Midlevels''' Added to the end. 
+
+Since the publication of English original, this problem was solved by Torsten Mütze +ref.
+
 *'''p.155, l. (-2).''' 8760 → 876
 **finished
 
