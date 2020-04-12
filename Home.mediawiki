@@ -149,6 +149,8 @@ Oddvar Kloster's proof and András Máthé's proof work for the 2-angel.(+ref)(+
 Brian Bowditch's proof works for the 4-angel.(+ref)
 Péter Gács's proof works only for a much larger constant.(+ref)
 
+*'''p.151, l. (-8)''' + ref to Ununfoldable polyhedra with convex faces, by Bern, Demaine &Co (ununfoldable = неразвёртываемые).
+
 *'''p.152, Illuminating, l. 3—4''' "in in" → "it in".
 **finished
 
