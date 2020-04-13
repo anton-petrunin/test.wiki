@@ -61,6 +61,9 @@ version works for even n.
 
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
 **finished
+
+*'''p.50, l.7''' we were not able to find it: L. M. Kelly, Am. Math. Mon., Vol. 55.
+
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
 *'''p.54, l.(-6)''' uyxv → uyvx
