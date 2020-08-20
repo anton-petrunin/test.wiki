@@ -144,7 +144,7 @@ alive---which is what we've been assuming---then the duel should never have been
 
 *'''p.127, Two Monks.''' Added the following in a footnote after first sentence.
 
-It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, if do not assume that, then the answer to the puzzle will be different.
+It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, without this assumption, the answer to the puzzle will be different.
 
 *'''p.129, l.9+ formula, l. 2+3.''' m → n.
 **finished
