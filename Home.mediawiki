@@ -109,9 +109,33 @@ Thinking back on it, it's pretty obvious that if the highest priority for all th
 alive---which is what we've been assuming---then the duel should never have been arranged.
 
 ==Handicaps==
-to be finished
+
+*'''p.103, l.11.''' three → four (or was it a joke?)
+
+*'''p.104, l.11.''' "and should trust him to move any pills around later" instead we say "and in which order to take them".
+
+*'''p.106, l.3.''' in (5), should we add "(around the corner if necessary)"
+
+*'''p.106, l.(-9).''' m-dash printed strangely 2 times.  
+
+*'''p.108, l.(-22)--(-20).''' the phrase "Then if..." changed to  "Therefore, if f(n) denotes the number of steps taken to solve the n-gon, then f(n)=f(n/2)(f(n/2)+2); since f(1)=2^1-1, we get f(n)=2^n-1 if n is a power of 2."
+
+*'''p.108, l.(-17).''' X → X'
+
+*'''p.108, l.(-7).''' "size of the set of its rotations" → "number of its different rotations"
+
+*'''p.109, l.9-10.''' "just looking at these m coordinates" → "just looking at u-w and u-w^(2k)" [otherwise you prove slightly weaker statement than at the end of p 108]
+
+*'''p.110, l.(-9)--(-8).''' "always" → "in this case" + "that it is his only option" → "that he does so".
+
+*'''p.111, l.(-10)--(-8).''' removed "Let us assume throughout that the pairs of suspects to which Lew and Ralph have narrowed their search are not identical, so that the killer is potentially identifiable." -- you make this assumption, but do not use latter.
+
+*'''p.114, l.(-18).''' "but then he can't" → "but then, as you know, he can't" [it wass discussed in the formulation.]
+
+*'''p.115, l.6--7.''' (1) -- removed "since when the lime for purchasing a new bottle nears, there won't be many pills left with which to play" -- we could not guess the meaning of this line.
 
 ==Toughies==
+
 *'''p.120, l.(-2).''' 16 → 15.
 **finished
 
