@@ -105,7 +105,7 @@
 
 *'''p.106, l.3.''' in (5), should we add "(around the corner if necessary)"
 
-*'''p.106, l.(-9).''' m-dash printed strangely 2 times.  
+*'''p.106, l.(-9).''' m-dash printed strangely 2 times. + should we add "Evidently 52 will be exposed at some moment"?
 
 *'''p.108, l.(-22)--(-20).''' the phrase "Then if..." changed to  "Therefore, if f(n) denotes the number of steps taken to solve the n-gon, then f(n)=f(n/2)(f(n/2)+2); since f(1)=2^1-1, we get f(n)=2^n-1 if n is a power of 2."
 
