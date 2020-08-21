@@ -113,13 +113,13 @@
 
 *'''p.108, l.(-7).''' "size of the set of its rotations" → "number of its different rotations"
 
-*'''p.109, l.9-10.''' "just looking at these m coordinates" → "just looking at u-w and u-w^(2k)" [otherwise you prove slightly weaker statement than at the end of p 108]
+*'''p.109, l.9-10.''' "just looking at these m coordinates" → "just looking at u-w and u-w^(2k)" (otherwise you prove slightly weaker statement than at the end of p 108)
 
 *'''p.110, l.(-9)--(-8).''' "always" → "in this case" + "that it is his only option" → "that he does so".
 
 *'''p.111, l.(-10)--(-8).''' removed "Let us assume throughout that the pairs of suspects to which Lew and Ralph have narrowed their search are not identical, so that the killer is potentially identifiable." -- you make this assumption, but do not use latter.
 
-*'''p.114, l.(-18).''' "but then he can't" → "but then, as you know, he can't" [it wass discussed in the formulation.]
+*'''p.114, l.(-18).''' "but then he can't" → "but then, as you know it, he can't" (it wass discussed in the formulation.)
 
 *'''p.115, l.6--7.''' (1) -- removed "since when the lime for purchasing a new bottle nears, there won't be many pills left with which to play" -- we could not guess the meaning of this line.
 
