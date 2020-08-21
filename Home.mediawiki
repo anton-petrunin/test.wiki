@@ -99,7 +99,7 @@
 
 *'''p.103, l.11.''' three → four (or was it a joke?)
 
-*'''p.104, l.11.''' "and should trust him to move any pills around later" instead we say "and in which order to take them".
+*'''p.104, l.(-3).''' removed "and should trust him to move any pills around later" -- we did not get its meaning.
 
 *'''p.105, l.3 in The Conway Immobilizer''' Are you sure you want to use "trick" here? 
 
