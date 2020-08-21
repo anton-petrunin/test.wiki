@@ -13,24 +13,12 @@
 ==Numbers==
 * '''p.15, l.(-7).''' k → n.
 **finished
-* '''p.16, l.12.''' Changed to the following.
+
+* '''p.16, l.12.''' Changed to the following: "Then n = c*5^j (mod 5^{j+1}), for some c in {1,2,3,4}.  Since 5 is prime, it follows that there's some d also in {1,2,3,4} such that d*10^j is also equal to c*5^j (mod 5^{j+1}).  Then either subtracting d*10^j or adding (5-d)*10^j will keep n zero-free and boost its divisibility, a contradiction."
 **finished
 
-Then n = c*5^j (mod 5^{j+1}), for some c in {1,2,3,4}.  Since 5 is prime, it follows that there's some d also in {1,2,3,4} such that d*10^j is also equal to c*5^j (mod 5^{j+1}).  Then either subtracting d*10^j or adding (5-d)*10^j will keep n zero-free and boost its divisibility, a contradiction.
-
-* '''p.16, Sums and Differences.''' Changed to the following.
+* '''p.16, Sums and Differences.''' Changed to the following: "Assume the set X, with members x_1 < x_2 < ... < x_25, is a counterexample.  Since the sums x_{25} + x_1, x_{25} + X_2, ..., x_{25} + x_{24} are not in X, the corresponding differences are in X; it follows that X_1 + x_{24} = x_2 + x_{24} = x_3 + x_{23} + ... = x_{12} + x_{13} = x_{25}.// The sums x_{24} + x_2, x_{24} + x_3, ..., x_{24} + x_{23} also exceed x_{25} (since x_{25} = x_{24} + x_1), thus are not in X, so again the corresponding differences are in X.  The difference x_{24} - x{23} can only be x_1, so the numbers x_2 up to x_{22} must pair up with x_2 + x_{22} = x_3 + x_{21} = x_4 + x_{20} = ... = x_{11} + x_{13} = x_{24}. But that leaves out x_{12}, so no such X can exist, and the puzzle's statement is proved.// The proof works for 25 replaced by any odd number n > 3 (for n=3, the set {1,2,3} is a counterexample) and a simpler version works for even n."
 **finished
-Assume the set X, with members x_1 < x_2 < ... < x_25, is a counterexample.  Since the sums
-x_{25} + x_1, x_{25} + X_2, ..., x_{25} + x_{24} are not in X, the corresponding differences are in X;
-it follows that X_1 + x_{24} = x_2 + x_{24} = x_3 + x_{23} + ... = x_{12} + x_{13} = x_{25}.
-
-The sums x_{24} + x_2, x_{24} + x_3, ..., x_{24} + x_{23} also exceed x_{25} (since x_{25} = x_{24} + x_1), thus
-are not in X, so again the corresponding differences are in X.  The difference x_{24} - x{23} can only be x_1,
-so the numbers x_2 up to x_{22} must pair up with x_2 + x_{22} = x_3 + x_{21} = x_4 + x_{20} = ... = x_{11} + x_{13} = x_{24}.
-But that leaves out x_{12}, so no such X can exist, and the puzzle's statement is proved.
-
-The proof works for 25 replaced by any odd number n > 3 (for n=3, the set {1,2,3} is a counterexample) and a simpler
-version works for even n.
 
 * '''First Odd Number.''' We made a Russian version, the answers are 18 018 089 and 18 018 881. The English answers are included in the footnote. Hope it is okey.
 **finished
@@ -38,22 +26,29 @@ version works for even n.
 ==Combinatorics==
 *'''p.23, l.6.''' n → 66.
 **finished
+
 *'''p.26, Handshakes, l.(11).''' A ↔ B 
 **finished
+
 *'''p.30, l.7.''' 2x ≥ → ≤.
 **finished
+
 *'''p.31, l.(-3).''' = → ≈
 **finished
 
 ==Probability==
 *'''p.33, l.(-4).''' reference changed to Tim van de Brug, Wouter Kager, and Ronald Meester, The asymptotics of group Russian roulette, Markov Processes and Related Fields 23, 35 - 66 (2017)
 **finished
+
 *'''p.33, l.(-3).''' we did not translate it — instead we wrote "The following problem is closely..." (Unsure what "honest" might mean in this context).
 **finished
+
 *'''p.37, l.(-3)—(-2).'''2x n → 6.
 **finished
+
 *'''p.38.''' we use ℙ instead of Pr — hope it is OK.
 **finished
+
 *'''p.42, l.(-1).''' k(( → (k(..)
 **finished
 
@@ -66,7 +61,9 @@ version works for even n.
 
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
+
 *'''p.54, l.(-6)''' uyxv → uyvx
+
 *'''p.55, citation from Khovanova.''' We removed the last sentence "These kinds of problems were informally referred to as coffins". The word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone and the sentance has no essential info.
 **finished
 
@@ -74,6 +71,7 @@ version works for even n.
 
 *'''p.73, l.(-4).''' $1.08 → $1.29.
 **finished
+
 *'''p.75, l.13—15 + l.(-7).''' 4x P → V
 **finished
 
@@ -94,19 +92,8 @@ version works for even n.
 *'''p.100, l.(-13).''' q → p.
 **finished
 
-*'''p.100, end.''' Added the following;
+*'''p.100, end.''' Added the following:"But wait.  We'e been assuming the others wouldn't do that, but now that we have allowed Alice that option, we must surely allow it to the others.  They can work out that whenever three duelers are still alive, Alice will never aim to kill.  Again applying retrograde analysis, if it gets to Carol with no one dead, should she kill Bob?  If Bob tried to shoot her, then yes.  But if Bob shot into the air, thereby suggesting a willingness to do so indefinitely, then Carol should do the same--that way, no one's life is at risk and when the ammunition runs out, everyone can go home and do math puzzles. Going back one turn, we deduce that Bob should indeed shoot into the air and the whole duel will be a dud.// Thinking back on it, it's pretty obvious that if the highest priority for all three parties is to stay alive---which is what we've been assuming---then the duel should never have been arranged."
 **finished
-
-But wait.  We'e been assuming the others wouldn't do that, but now that we have allowed Alice that
-option, we must surely allow it to the others.  They can work out that whenever three duelers are still
-alive, Alice will never aim to kill.  Again applying retrograde analysis, if it gets to Carol with
-no one dead, should she kill Bob?  If Bob tried to shoot her, then yes.  But if Bob shot into the air,
-thereby suggesting a willingness to do so indefinitely, then Carol should do the same--that way,
-no one's life is at risk and when the ammunition runs out, everyone can go home and do math puzzles.
-Going back one turn, we deduce that Bob should indeed shoot into the air and the whole duel will be a dud.
-
-Thinking back on it, it's pretty obvious that if the highest priority for all three parties is to stay
-alive---which is what we've been assuming---then the duel should never have been arranged.
 
 ==Handicaps==
 
@@ -142,16 +129,12 @@ alive---which is what we've been assuming---then the duel should never have been
 *'''p.121, l.6.''' first → previous.
 **finished
 
-*'''p.127, Two Monks.''' Added the following in a footnote after first sentence.
-
-It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, without this assumption, the answer to the puzzle will be different.
+*'''p.127, Two Monks.''' Added the following in a footnote after first sentence: "It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, without this assumption, the answer to the puzzle will be different."
 
 *'''p.129, l.9+ formula, l. 2+3.''' m → n.
 **finished
 
-*'''Area versus Diameter''' We add the following to the first par:
-
-This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy.
+*'''Area versus Diameter''' We add the following to the first par: "This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy."
 
 *'''p.131, formula, l.(-12).''' radius → diameter.
 **finished
@@ -164,47 +147,40 @@ This statement is known as ''isodiametric inequality''. Another proof can be obt
 *'''p.134, formula.'''  "2^{k-1}-2" → "(2^{k-1}-2)". 
 **finished
 
-*'''p.137, Ys in the Plane.''' Added a footnote after first par: This problem had been considered in Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85--88.
+*'''p.137, Ys in the Plane.''' Added a footnote after first par: "This problem had been considered in Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85--88."
 
 ==Unsolved Puzzles==
+
 *'''p.147, l. 3—6.''' Maybe it is better to change "reasonable" → "simple" --- any strategy can be described as a "potential function" and working strategy should be reasonable.
 
-*'''p.147, end of Conway's Angle and Devil''' Added to the end.
-
-Since the publication of English original, this problem was solved by independently at least 4 times.
+*'''p.147, end of Conway's Angle and Devil''' Added to the end: "Since the publication of English original, this problem was solved by independently at least 4 times.
 Oddvar Kloster's proof and András Máthé's proof work for the 2-angel.(+ref)(+ref)
 Brian Bowditch's proof works for the 4-angel.(+ref)
-Péter Gács's proof works only for a much larger constant.(+ref)
+Péter Gács's proof works only for a much larger constant.(+ref)"
 
 *'''p.151, l. (-8)''' + ref to Ununfoldable polyhedra with convex faces, by Bern, Demaine &Co (ununfoldable = неразвёртываемые).
 
 *'''p.152, Illuminating, l. 3—4''' "in in" → "it in".
 **finished
 
-*'''p.153, l. 2''' Added a footnote: Practiacally the same example was given in Lionel Penrose and Roger Penrose, Puzzles for christmas, New Scientist 25(1958), 1580--1581.
+*'''p.153, l. 2''' Added a footnote: "Practiacally identical example was given in Lionel Penrose and Roger Penrose, Puzzles for christmas, New Scientist 25(1958), 1580--1581."
 **finished
 
 *'''p.154, end of Gridlock''' added a ref to "The jammed phase of the Biham-Middleton-Levine traffic model" by O. Angel and Co.
 
 *'''p.154, l. (-8)—(-6).''' We can not get the meaning of this sentence — infection is connected to number of investigations, but why it is a warning, and why it is in one sentence?
 
-*'''p.155, Midlevels''' Added to the end. 
+*'''p.155, Midlevels''' Added to the end: "Since the publication of English original, this problem was solved by Torsten Mütze +ref."
 
-Since the publication of English original, this problem was solved by Torsten Mütze +ref.
-
-*'''p.155, Buliding Venn,''' added before "But the original..."
-
-A dual problem was solved by Gara Pruesse and Frank Ruskey.(+ref)
+*'''p.155, Buliding Venn,''' added before "But the original...": "A dual problem was solved by Gara Pruesse and Frank Ruskey.(+ref)"
 
 *'''p.155, l. (-2).''' 8760 → 876
 **finished
 
-*'''p.156, l. 3—17.''' a part repeated from the formulatin, we changed notation as in the formulation n → k, a → m, b → n.
+*'''p.156, l. 3—17.''' a part repeated from the formulation, we changed notation as in the formulation n → k, a → m, b → n.
 **finished
 
-*'''p.157, All Roads.''' Added to the end. 
-
-Since the publication of English original, this problem was solved by Avraham Naumovich Trahtman +ref.
+*'''p.157, All Roads.''' Added to the end: "Since the publication of English original, this problem was solved by Avraham Naumovich Trahtman +ref."
 
 *'''p.157, l.(-6).''' Wojcik → W\'{o}jcik.
 **finished
