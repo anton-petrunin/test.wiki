@@ -37,6 +37,7 @@
 **finished
 
 ==Probability==
+
 *'''p.33, l.(-4).''' reference changed to Tim van de Brug, Wouter Kager, and Ronald Meester, The asymptotics of group Russian roulette, Markov Processes and Related Fields 23, 35 - 66 (2017)
 **finished
 
@@ -86,6 +87,7 @@
 *'''p.92.''' left/right has unclear meaning here, we use fall/escape instead.
 
 ==More games==
+
 * '''first sentance.''' removed () and added a sentence "Such argument can be a right strategy for another player".
 **finished
 
@@ -117,7 +119,7 @@
 
 *'''p.110, l.(-9)--(-8).''' "always" → "in this case" + "that it is his only option" → "that he does so".
 
-*'''p.111, l.(-10)--(-8).''' removed "Let us assume throughout that the pairs of suspects to which Lew and Ralph have narrowed their search are not identical, so that the killer is potentially identifiable." -- you make this assumption, but do not use latter.
+*'''p.111, l.(-10)--(-8).''' removed "throughout" -- you do not use latter.
 
 *'''p.114, l.(-18).''' "but then he can't" → "but then, as you know it, he can't" (it wass discussed in the formulation.)
 
