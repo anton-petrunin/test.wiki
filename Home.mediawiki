@@ -145,6 +145,8 @@
 
 *'''p.131, l.(-10).''' we add in text "; this question is known as  ''Lebesgue's problem''."
 
+*'''p.131--132. Area versus Diameter.''' Is it OK to add a picture here?
+
 *'''p.132, first two formulas.''' 2x: π → π/2
 **finished
 
