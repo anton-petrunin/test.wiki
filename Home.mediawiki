@@ -44,6 +44,8 @@
 *'''p.33, l.(-3).''' we did not translate it — instead we wrote "The following problem is closely..." (Unsure what "honest" might mean in this context).
 **finished
 
+*'''p.37, l.1 in Rolling All the Numbers.''' Is it okey to remove "mean waiting time" -- it is not a priciple? 
+
 *'''p.37, l.(-3)—(-2).'''2x n → 6.
 **finished
 
