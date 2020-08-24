@@ -60,7 +60,7 @@
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
 **finished
 
-*'''p.50, l.7''' we were not able to find it: L. M. Kelly, Am. Math. Mon., Vol. 55.
+*'''p.50, l.7''' +ref: "Coxeter, H. S. M. ``A problem of collinear points''. \emph{Amer. Math. Monthly} Vol. 55 (1948), 26--28."
 
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
