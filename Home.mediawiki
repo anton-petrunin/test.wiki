@@ -101,29 +101,41 @@
 
 ==Handicaps==
 
-*'''p.103, l.11.''' three → four (or was it a joke?)
+*'''p.103, l.11.''' three → four.
+**finished
 
-*'''p.104, l.(-3).''' removed "and should trust him to move any pills around later" -- we did not get its meaning.
-
-*'''p.105, l.3 in The Conway Immobilizer''' Are you sure you want to use "trick" here? 
+*'''p.104, l.(-3).''' "him to move" → "him not to move"
+**finished
 
 *'''p.106, l.3.''' in (5), should we add "(around the corner if necessary)"
+**finished
 
-*'''p.106, l.(-9).''' m-dash printed strangely 2 times. + should we add "Evidently 52 will be exposed at some moment"?
+*'''p.106, l.(-9).''' 2x –- → —  
+**finished
+
+*'''p.106, l.(-9).''' + "Evidently 52 will be exposed at some moment."
+**finished
 
 *'''p.108, l.(-22)--(-20).''' the phrase "Then if..." changed to  "Therefore, if f(n) denotes the number of steps taken to solve the n-gon, then f(n)=f(n/2)(f(n/2)+2); since f(1)=2^1-1, we get f(n)=2^n-1 if n is a power of 2."
+**finished
 
 *'''p.108, l.(-17).''' X → X'
+**finished
 
 *'''p.108, l.(-7).''' "size of the set of its rotations" → "number of its different rotations"
+**finished
 
-*'''p.109, l.9-10.''' "just looking at these m coordinates" → "just looking at u-w and u-w^(2k)" (otherwise you prove slightly weaker statement than at the end of p 108)
+*'''p.109, l.9-10.''' "just looking at these m coordinates" → "just looking at u-w and u-w^(2k)"
+**finished
 
 *'''p.110, l.(-9)--(-8).''' "always" → "in this case" + "that it is his only option" → "that he does so".
+**finished
 
 *'''p.111, l.(-10)--(-8).''' removed "throughout" -- you do not use latter.
+**finished
 
-*'''p.114, l.(-18).''' "but then he can't" → "but then, as you know it, he can't" (it wass discussed in the formulation.)
+*'''p.114, l.(-18).''' "but then he can't" → "but then, as you know it, he can't"
+**finished
 
 *'''p.115, l.6--7.''' (1) -- removed "since when the lime for purchasing a new bottle nears, there won't be many pills left with which to play" -- we could not guess the meaning of this line.
 
@@ -159,11 +171,14 @@
 
 ==Unsolved Puzzles==
 
-*'''p.147, l. 3—6.''' Maybe it is better to change "reasonable" → "simple" --- any strategy can be described as a "potential function" and working strategy should be reasonable.
+*'''p.147, l. 3—6.'''  "reasonable" → "simple"
+**finished
 
 *'''p.147, end of Conway's Angle and Devil''' Added to the end: "Since the publication of English original, this problem was solved by independently at least 4 times. Oddvar Kloster's proof(+ref) and András Máthé's proof(+ref) work for the 2-angel. Brian Bowditch's proof(+ref) works for the 4-angel. Péter Gács's proof(+ref) works only for a much larger constant."
+**finished
 
 *'''p.151, l. (-8)''' + ref to Ununfoldable polyhedra with convex faces, by Bern, Demaine &Co (ununfoldable = неразвёртываемые).
+**finished
 
 *'''p.152, Illuminating, l. 3—4''' "in in" → "it in".
 **finished
@@ -171,13 +186,17 @@
 *'''p.153, l. 2''' Added a footnote: "Practiacally identical example was given in Lionel Penrose and Roger Penrose, Puzzles for christmas, New Scientist 25(1958), 1580--1581."
 **finished
 
-*'''p.154, end of Gridlock''' added a ref to "The jammed phase of the Biham-Middleton-Levine traffic model" by O. Angel and Co.
+*'''p.154, end of Gridlock''' added "Since the publication of English original, the case p\approx 1 was solved by ... +ref to The jammed phase of the Biham-Middleton-Levine traffic model" by O. Angel and Co."
+**finished
 
-*'''p.154, l. (-8)—(-6).''' We can not get the meaning of this sentence — infection is connected to number of investigations, but why it is a warning, and why it is in one sentence?
+*'''p.154, l. (-8)—(-6).''' The "warings" are removed (since it is solved now).
+**finished
 
 *'''p.155, Midlevels''' Added to the end: "Since the publication of English original, this problem was solved by Torsten Mütze +ref."
+**finished
 
 *'''p.155, Buliding Venn,''' added before "But the original...": "A dual problem was solved by Gara Pruesse and Frank Ruskey.(+ref)"
+**finished
 
 *'''p.155, l. (-2).''' 8760 → 876
 **finished
@@ -185,7 +204,8 @@
 *'''p.156, l. 3—17.''' a part repeated from the formulation, we changed notation as in the formulation n → k, a → m, b → n.
 **finished
 
-*'''p.157, All Roads.''' Added to the end: "Since the publication of English original, this problem was solved by Avraham Naumovich Trahtman +ref."
+*'''p.157, All Roads.''' Added to the end: "Since the publication of English original, this problem was solved by Avraham Trahtman +ref."
+**finished
 
 *'''p.157, l.(-6).''' Wojcik → W\'{o}jcik.
 **finished
