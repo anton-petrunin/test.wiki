@@ -88,7 +88,7 @@
 *'''p.89.''' θ → φ 
 **finished
 
-*'''p.92.''' left/right has unclear meaning here, we use fall/escape instead.
+*'''p.92.''' "left/right" is used as a shortcut for "fall off the line to the left" and "run out to infinity on the right" --- we use "fall/escape" instead.
 
 ==More games==
 
