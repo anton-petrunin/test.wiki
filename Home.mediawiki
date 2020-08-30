@@ -1,3 +1,5 @@
+==General==
+
 *We exchanged refs to color in pictures to b/w version. 
 **finished
 
@@ -60,6 +62,7 @@
 **finished
 
 *'''p.50, l.7''' +ref: "Coxeter, H. S. M. ``A problem of collinear points''. Amer. Math. Monthly Vol. 55 (1948), 26--28."
+**finished
 
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
@@ -145,11 +148,13 @@
 **finished
 
 *'''p.127, Two Monks.''' Added the following in a footnote after first sentence: "It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, without this assumption, the answer to the puzzle will be different."
+**finished
 
 *'''p.129, l.9+ formula, l. 2+3.''' m → n.
 **finished
 
 *'''Area versus Diameter''' We add the following to the first par: "This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy."
+**finished
 
 *'''p.131, formula, l.(-12).''' radius → diameter.
 **finished
@@ -165,6 +170,7 @@
 **finished
 
 *'''p.137, Ys in the Plane.''' Added a footnote after first par: "This problem had been considered in Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85--88."
+**finished
 
 ==Unsolved Puzzles==
 
