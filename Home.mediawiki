@@ -61,13 +61,13 @@
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
 **finished
 
+*'''p.49, l.(-6)''' uyxv → uyvx
+
 *'''p.50, l.7''' +ref: "Coxeter, H. S. M. ``A problem of collinear points''. Amer. Math. Monthly Vol. 55 (1948), 26--28."
 **finished
 
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
-
-*'''p.54, l.(-6)''' uyxv → uyvx
 
 *'''p.55, citation from Khovanova.''' We removed the last sentence "These kinds of problems were informally referred to as coffins". The word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone and the sentance has no essential info.
 **finished
