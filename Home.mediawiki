@@ -23,7 +23,7 @@
 
 * '''p.17, l.3.''' (p,n) → gcd(p,n); (p,q) → gcd(p,q) --- gcd is used on page 19.
 
-* '''p.17, l.4--6.''' "Thus, each pair p,q satisfying the conditions of the puzzle signifies a loss of 1/pq but a gain of 1/pn + 1/qn = 1/pq, neatly cancelling."  →   "Thus, each pair p,q satisfying the second condition corresponds to two pairs p,n and q,n satisfying the first condition, and the loss of 1/pq is neatly cancelling the gain of 1/pn + 1/qn = 1/pq."                                                                                                                                                                                                                                                                                         
+* '''p.17, l.4--6.''' "the conditions of the puzzle"  should be "the second condition" we changed wording slightly.                                                                                                                                                                                                                                                                                  
 
 * '''First Odd Number.''' We made a Russian version, the answers are 18 018 089 and 18 018 881. The English answers are included in the footnote. Hope it is okey.
 **finished
