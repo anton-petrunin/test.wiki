@@ -21,6 +21,8 @@
 * '''p.16, Sums and Differences.''' Changed to the following: "Assume the set X, with members x_1 < x_2 < ... < x_25, is a counterexample.  Since the sums x_{25} + x_1, x_{25} + X_2, ..., x_{25} + x_{24} are not in X, the corresponding differences are in X; it follows that X_1 + x_{24} = x_2 + x_{24} = x_3 + x_{23} + ... = x_{12} + x_{13} = x_{25}.// The sums x_{24} + x_2, x_{24} + x_3, ..., x_{24} + x_{23} also exceed x_{25} (since x_{25} = x_{24} + x_1), thus are not in X, so again the corresponding differences are in X.  The difference x_{24} - x{23} can only be x_1, so the numbers x_2 up to x_{22} must pair up with x_2 + x_{22} = x_3 + x_{21} = x_4 + x_{20} = ... = x_{11} + x_{13} = x_{24}. But that leaves out x_{12}, so no such X can exist, and the puzzle's statement is proved.// The proof works for 25 replaced by any odd number n > 3 (for n=3, the set {1,2,3} is a counterexample) and a simpler version works for even n."
 **finished
 
+* '''p.17, l.4--6.''' "Thus, each pair p,q satisfying the conditions of the puzzle signifies a loss of 1/pq but a gain of 1/pn + 1/qn = l/pq, neatly cancelling."  →   "Thus, each pair p,q satisfying the second condition corresponds to two pairs p,n and q,n satisfying the first condition, and the loss of 1/pq is neatly cancelling the gain of 1/pn + 1/qn = l/pq."                                                                                                                                                                                                                                                                                         
+
 * '''First Odd Number.''' We made a Russian version, the answers are 18 018 089 and 18 018 881. The English answers are included in the footnote. Hope it is okey.
 **finished
 
