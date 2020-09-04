@@ -29,6 +29,7 @@
 **finished
 
 ==Combinatorics==
+
 *'''p.23, l.6.''' n → 66.
 **finished
 
@@ -61,6 +62,8 @@
 **finished
 
 ==Geometry==
+
+*'''p.44''' is it okey to remove the line "(Check the figure below if you find this hard to visualize.)"? For sure people will look at the figure.
 
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
 **finished
