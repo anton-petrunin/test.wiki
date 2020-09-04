@@ -78,6 +78,8 @@
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
 
+*'''p.53, l. 10''' "There is a a lovely proof of this fact" → "This is the so called ''plank problem'' and it has a lovely proof."
+
 *'''p.55, citation from Khovanova.''' We removed the last sentence "These kinds of problems were informally referred to as coffins". The word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone and the sentance has no essential info.
 **finished
 
