@@ -65,6 +65,8 @@
 
 *'''p.44''' is it okey to remove the line "(Check the figure below if you find this hard to visualize.)"? For sure people will look at the figure.
 
+*'''p.46, l. (-11).  Rhombing Tilling''' "bigger" → "more types of"
+
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
 **finished
 
