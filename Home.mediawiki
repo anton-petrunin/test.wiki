@@ -169,7 +169,7 @@
 *'''Area versus Diameter''' We add the following to the first par: "This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy."
 **finished
 
-*'''p.131, intro to Area versus Diameter''' Is it okey to change intro to the following: "This is so called ''isodiametric inequality''; it is due to to Ludwig Bieberbach (+ Bieberbach, Ludwig.  "Über eine Extremaleigenschaft des Kreises." Jahresbericht der Deutschen Mathematiker-Vereinigung 24 (1915): 247-250.) A proof can be obtaned by applying the Brunn--Minkowski inequality to the figure and its centrally symmetric copy. We present another proof based on elementary calculations."
+*'''+''' +ref "Bieberbach, Ludwig.  "Über eine Extremaleigenschaft des Kreises." Jahresbericht der Deutschen Mathematiker-Vereinigung 24 (1915): 247-250.)" 
 
 *'''p.131, l.(-12).''' radius → diameter.
 **finished
