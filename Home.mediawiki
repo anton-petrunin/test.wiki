@@ -95,6 +95,8 @@
 
 ==Algorithms==
 
+*'''p.83, l.3.''' "...appeared on Moscow Mathematical Olympiad 1986, then..."
+
 *'''p.84, l.(-10).''' "state can" → "state of this pair of buckets can"
 **finished
 
