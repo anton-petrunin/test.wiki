@@ -95,7 +95,7 @@
 
 ==Algorithms==
 
-*'''p.83, l.3.''' "...appeared on Moscow Mathematical Olympiad 1986, then..."
+*'''p.83, l.3.''' "...appeared on Moscow Mathematical Olympiad 1986, then..." +ref "Gábor Pete: Hogyan gyepesítsünk kockát? ''Polygon (Szeged)'' VII:1 (1997), 69--80"
 
 *'''p.84, l.(-10).''' "state can" → "state of this pair of buckets can"
 **finished
