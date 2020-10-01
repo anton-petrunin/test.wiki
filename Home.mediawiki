@@ -226,6 +226,8 @@
 *'''p.156, l. 3—17.''' a part repeated from the formulation, we changed notation as in the formulation n → k, a → m, b → n.
 **finished
 
+*'''p.156, middle''' "to get the last one" → "''not'' to get the last one"
+
 *'''p.157, All Roads.''' Added to the end: "Since the publication of English original, this problem was solved by Avraham Trahtman +ref."
 **finished
 
