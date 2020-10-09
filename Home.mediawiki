@@ -22,8 +22,10 @@
 **finished
 
 * '''p.17, l.3.''' (p,n) → gcd(p,n); (p,q) → gcd(p,q) --- gcd is used on page 19.
+**finished
 
-* '''p.17, l.4--6.''' "the conditions of the puzzle"  should be "the second condition" we changed wording slightly.                                                                                                                                                                                                                                                                                  
+* '''p.17, l.4--6.''' "the conditions of the puzzle"  should be "the second condition" we changed wording slightly.
+**finished                                                                                                                                                                                                                                                                           
 
 * '''First Odd Number.''' We made a Russian version, the answers are 18 018 089 and 18 018 881. The English answers are included in the footnote. Hope it is okey.
 **finished
@@ -50,7 +52,8 @@
 *'''p.33, l.(-3).''' we did not translate it — instead we wrote "The following problem is closely..." (Unsure what "honest" might mean in this context).
 **finished
 
-*'''p.37, l.1 in Rolling All the Numbers.''' Is it okey to remove "mean waiting time" -- it is not a priciple? 
+*'''p.37, l.1 in Rolling All the Numbers.''' "principle" → "concept"? 
+**finished
 
 *'''p.37, l.(-3)—(-2).'''2x n → 6.
 **finished
@@ -64,13 +67,13 @@
 ==Geometry==
 
 *'''p.44''' is it okey to remove the line "(Check the figure below if you find this hard to visualize.)"? For sure people will look at the figure.
-
-*'''p.46, l. (-11).  Rhombing Tilling''' "bigger" → "more types of"
+**finished
 
 *'''p.48, Magic with Cubes l.2 and further.''' "cross sections" → "projections".
 **finished
 
 *'''p.49, l.(-6)''' uyxv → uyvx
+**finished
 
 *'''p.50, l.7''' +ref: "Coxeter, H. S. M. ``A problem of collinear points''. Amer. Math. Monthly Vol. 55 (1948), 26--28."
 **finished
@@ -79,6 +82,7 @@
 **finished
 
 *'''p.53, l. 10''' "There is a a lovely proof of this fact" → "This is the so called ''plank problem'' and it has a lovely proof."
+**finished
 
 *'''p.55, citation from Khovanova.''' We removed the last sentence "These kinds of problems were informally referred to as coffins". The word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone and the sentance has no essential info.
 **finished
@@ -86,6 +90,7 @@
 ==Games==
 
 *'''p.71''' Two times  "Betting on the Next Card, Version I" → "this puzzle". 
+**finished
 
 *'''p.73, l.(-4).''' $1.08 → $1.29.
 **finished
@@ -96,6 +101,7 @@
 ==Algorithms==
 
 *'''p.83, l.3.''' "...appeared on Moscow Mathematical Olympiad 1986, then..." +ref "Gábor Pete: Hogyan gyepesítsünk kockát? ''Polygon (Szeged)'' VII:1 (1997), 69--80"
+**finished
 
 *'''p.84, l.(-10).''' "state can" → "state of this pair of buckets can"
 **finished
@@ -168,10 +174,8 @@
 *'''p.129, l.9+ formula, l. 2+3.''' m → n.
 **finished
 
-*'''Area versus Diameter''' We add the following to the first par: "This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy."
+*'''Area versus Diameter''' We add the following to the first par: "This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy." +ref "Bieberbach, Ludwig.  "Über eine Extremaleigenschaft des Kreises." Jahresbericht der Deutschen Mathematiker-Vereinigung 24 (1915): 247-250.)" 
 **finished
-
-*'''+''' +ref "Bieberbach, Ludwig.  "Über eine Extremaleigenschaft des Kreises." Jahresbericht der Deutschen Mathematiker-Vereinigung 24 (1915): 247-250.)" 
 
 *'''p.131, l.(-12).''' radius → diameter.
 **finished
@@ -227,6 +231,7 @@
 **finished
 
 *'''p.156, middle''' "to get the last one" → "''not'' to get the last one"
+**finished
 
 *'''p.157, All Roads.''' Added to the end: "Since the publication of English original, this problem was solved by Avraham Trahtman +ref."
 **finished
