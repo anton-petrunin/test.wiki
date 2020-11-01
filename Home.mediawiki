@@ -3,6 +3,8 @@
 *We exchanged refs to color in pictures to b/w version. 
 **finished
 
+*The chapters are not numbered in the text, but in all references use the number of chapter + its name -- maybe it is better to remove the number?
+
 ==Insigh==
 
 * '''p.10, l.(-8)—(-7).''' we changed "the measure of the distances" to "total length of the intervals I_{ij}".
