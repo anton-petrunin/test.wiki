@@ -89,6 +89,10 @@
 *'''p.55, citation from Khovanova.''' We removed the last sentence "These kinds of problems were informally referred to as coffins". The word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone and the sentance has no essential info.
 **finished
 
+==Geography(!)==
+
+*'''p.63, l.(-10 -- -8).''' 2x "less" → "more"
+
 ==Games==
 
 *'''p.71''' Two times  "Betting on the Next Card, Version I" → "this puzzle". 
