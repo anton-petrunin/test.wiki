@@ -3,7 +3,7 @@
 *We exchanged refs to color in pictures to b/w version. 
 **finished
 
-*The chapters are not numbered in the text, but in all references use the number of chapter + its name -- maybe it is better to remove these numbers?
+*The chapters are not numbered in the text, but in all references use the number of chapter + its name -- maybe it is better to remove these numbers? We use names instead or first/last if possible.
 
 ==Insigh==
 
