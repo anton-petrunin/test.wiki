@@ -7,7 +7,7 @@
 
 ==Insigh==
 
-* '''p.1, l.(-5).'' There are two prinings with Ehud Friedgut OR Noga Alon — what is right?
+* '''p.1, l.(-5).''' There are two prinings with Ehud Friedgut OR Noga Alon — what is right?
 
 * '''p.10, l.(-8)—(-7).''' we changed "the measure of the distances" to "total length of the intervals I_{ij}".
 **finished
