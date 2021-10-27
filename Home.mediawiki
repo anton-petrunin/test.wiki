@@ -5,6 +5,8 @@
 
 *The chapters are not enumerated in the text, but in all references use the number of chapter. We use names instead or first/last if possible.
 
+*We add references to a few problem-books in footnotes; mostly to "Problems from All Soviet Union Mathematical Competitions". Hope it is OK.
+
 ==Insigh==
 
 * '''p.1, l.(-5).''' There are two prinings with Ehud Friedgut OR Noga Alon — which is right?
