@@ -90,6 +90,8 @@
 *'''p.50, l.7''' +ref: "Coxeter, H. S. M. ``A problem of collinear points''. Amer. Math. Monthly Vol. 55 (1948), 26--28."
 **finished
 
+* '''p.50.''' L → ℓ
+
 *'''p.52, Pinting the polyhedron''' + footnote with a referencee to lecture 21 in «Mathematical Omnibus» of Tabachnikov and Fuks (added in translation).
 **finished
 
