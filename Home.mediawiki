@@ -101,7 +101,7 @@
 *'''p.55, citation from Khovanova.''' We removed the last sentence "These kinds of problems were informally referred to as coffins". The word "coffin" (гроб) changed its meaning — now it is just a very hard problem; in 70's it was a problem designed to kill someone and the sentance has no essential info.
 **finished
 
-*'''p.56.'' Proof of Sphere and Quadrilateral: Is it OK to change i → A_i?
+*'''p.56.''' Proof of Sphere and Quadrilateral: Is it OK to change i → A_i?
 
 ==Geography(!)==
 
