@@ -146,6 +146,8 @@
 *'''p.103, l.11.''' three → four.
 **finished
 
+*'''p.103, The One-Bulb Room.''' Add "(The initial position of the switch is unknown.)" before "Help them..."
+
 *'''p.104, l.(-3).''' "him to move" → "him not to move"
 **finished
 
