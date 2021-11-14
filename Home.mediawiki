@@ -160,6 +160,8 @@
 *'''p.106, l.(-9).''' + "Evidently 52 will be exposed at some moment."
 **finished
 
+*'''p.108, l.2.''' "then the sequence ADANASADAND will turn on the bulb in at most 12 steps." → "then the sequence ADANADASADANADA will turn on the bulb in at most 15 steps."
+
 *'''p.108, l.(-22)--(-20).''' the phrase "Then if..." changed to  "Therefore, if f(n) denotes the number of steps taken to solve the n-gon, then f(n)=f(n/2)(f(n/2)+2); since f(1)=2^1-1, we get f(n)=2^n-1 if n is a power of 2."
 **finished
 
