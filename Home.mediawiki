@@ -7,6 +7,8 @@
 
 *We add references to a few problem-books in footnotes; mostly to "Problems from All Soviet Union Mathematical Competitions". Hope it is OK.
 
+*We decided to move most of comments to an Appendix, it includes some of the comments below. Hope it is OK. If needed I could translate this appendix for you.
+
 ==Insigh==
 
 * '''p.8, l.4--8.''' L → ℓ
