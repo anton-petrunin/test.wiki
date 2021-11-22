@@ -67,7 +67,7 @@
 *'''p.37, l.1 in Rolling All the Numbers.''' "principle" → "concept"? 
 **finished
 
-*'''p.37, l.(-3)—(-2).'''2x n → 6.
+*'''p.37, l.(-3)—(-2).''' 2x n → 6.
 **finished
 
 *'''p.38.''' we use ℙ instead of Pr — hope it is OK.
