@@ -195,12 +195,14 @@
 
 *'''p.127, Two Monks.''' Added the following in a footnote after first sentence: "It's reasonable to assume there are only finitely many monotonic segments; it doesn't make sense for a segment to bemuch shorter than a monk's step size. However, without this assumption, the answer to the puzzle will be different."
 **finished
+*** moved to the appendix
 
 *'''p.129, l.9+ formula, l. 2+3.''' m → n.
 **finished
 
 *'''Area versus Diameter''' We add the following to the first par: "This statement is known as ''isodiametric inequality''. Another proof can be obtained by applying Brunn–Minkowski inequality to the figure and its centrally-simmetric copy." +ref "Bieberbach, Ludwig.  "Über eine Extremaleigenschaft des Kreises." Jahresbericht der Deutschen Mathematiker-Vereinigung 24 (1915): 247-250.)" 
 **finished
+*** moved to the appendix
 
 *'''p.131, l.(-12).''' radius → diameter.
 **finished
@@ -219,6 +221,7 @@
 
 *'''p.137, Ys in the Plane.''' Added a footnote after first par: "This problem had been considered in Moore, R. L. "Concerning triods in the plane and the junction points of plane continua." Proceedings of the National Academy of Sciences of the United States of America 14.1 (1928): 85--88."
 **finished
+*** moved to the appendix
 
 ==Unsolved Puzzles==
 
