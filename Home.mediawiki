@@ -113,8 +113,9 @@
 
 ==Geography(!)==
 
-*'''p.63, l.(-10 -- -8).''' 2x "less" → "more"
+*'''p.63, l.(-10 -- -8).''' 3x "less" → "more"
 **finished
+
 
 ==Games==
 
